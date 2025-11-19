@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "src": "/Gallary/1.jpg",
+    "title": "Welcome Meetup"
+  },
+  {
+    "id": 2,
+    "src": "/Gallary/2.jpg",
+    "title": "Team Introduction Session"
+  },
+  {
+    "id": 3,
+    "src": "/Gallary/3.jpg",
+    "title": "Project Planning Day"
+  },
+  {
+    "id": 4,
+    "src": "/Gallary/4.jpg",
+    "title": "Workshop Highlights"
+  },
+  {
+    "id": 5,
+    "src": "/Gallary/5.jpg",
+    "title": "Club Activity Snapshot"
+  },
+  {
+    "id": 6,
+    "src": "/Gallary/6.jpg",
+    "title": "Outdoor Group Event"
+  },
+  {
+    "id": 7,
+    "src": "/Gallary/7.jpg",
+    "title": "Team Collaboration Moment"
+  },
+  {
+    "id": 8,
+    "src": "/Gallary/8.jpg",
+    "title": "Training Session"
+  },
+  {
+    "id": 9,
+    "src": "/Gallary/9.jpg",
+    "title": "Creative Discussion"
+  },
+  {
+    "id": 10,
+    "src": "/Gallary/10.jpg",
+    "title": "Annual Gathering"
+  },
+  {
+    "id": 11,
+    "src": "/Gallary/11.jpg",
+    "title": "Team Celebration"
+  },
+  {
+    "id": 12,
+    "src": "/Gallary/12.jpg",
+    "title": "Club Event Highlights"
+  },
+  {
+    "id": 13,
+    "src": "/Gallary/13.jpg",
+    "title": "Member Engagement"
+  },
+  {
+    "id": 14,
+    "src": "/Gallary/14.jpg",
+    "title": "Special Activity Day"
+  },
+  {
+    "id": 15,
+    "src": "/Gallary/15.jpg",
+    "title": "Group Photo Moment"
+  }
+]
